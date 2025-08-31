@@ -1,0 +1,21 @@
+{
+    "buy": [
+        {
+            "user": "admin",
+            "type": "buy",
+            "price": 12.0,
+            "shares": 10,
+            "decision": "yes",
+            "timestamp": "2025-07-25T18:29:56.777712"
+        },
+        {
+            "user": "alice",
+            "type": "buy",
+            "price": 60.0,
+            "shares": 5,
+            "decision": "no",
+            "timestamp": "2025-07-25T18:36:02.552114"
+        }
+    ],
+    "sell": []
+}

@@ -1,0 +1,29 @@
+[
+    {
+        "username": "alice",
+        "password": "alice123",
+        "balance": 441.0,
+        "portfolio": {
+            "jaansauraj-bihar": {
+                "yes": 0,
+                "no": 5
+            }
+        }
+    },
+    {
+        "username": "admin",
+        "password": "admin",
+        "balance": 559.0,
+        "portfolio": {
+            "jaansauraj-bihar": {
+                "yes": 5
+            }
+        }
+    },
+    {
+        "username": "it",
+        "password": "it",
+        "balance": 800,
+        "portfolio": {}
+    }
+]
